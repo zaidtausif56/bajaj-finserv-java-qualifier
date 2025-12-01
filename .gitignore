@@ -1,0 +1,50 @@
+# .gitignore for Spring Boot / Maven Project
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package Files
+
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+# target/  # DISABLED - Need to submit JAR from target folder
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot
+spring-boot-*.log
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+.metadata/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Application specific
+application-local.properties

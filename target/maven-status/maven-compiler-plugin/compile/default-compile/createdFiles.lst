@@ -1,0 +1,6 @@
+com\bajaj\Application.class
+com\bajaj\model\SolutionRequest.class
+com\bajaj\service\WebhookService.class
+com\bajaj\model\WebhookRequest.class
+com\bajaj\model\WebhookResponse.class
+com\bajaj\service\SqlSolutionService.class
